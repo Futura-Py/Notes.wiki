@@ -21,4 +21,4 @@ git commit -m "My New Feature"
 git push
 ```
 
-Now create a pull request on the txt2 repo.
+Now create a pull request on the onyx repo.
